@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R. Mareeswaran - Portfolio</title>
+  <style>
+    /* ===== Global Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      display: flex;
+      background: #f4f7fb;
+      color: #333;
+    }
+
+    /* ===== Sidebar Navigation ===== */
+    nav {
+      width: 250px;
+      background: #2c3e50;
+      color: #fff;
+      min-height: 100vh;
+      padding: 30px 20px;
+      position: fixed;
+    }
+
+    nav h2 {
+      margin-bottom: 30px;
+      font-size: 1.5rem;
+      text-align: center;
+      color: #ffd700;
+    }
+
+    nav ul {
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 20px 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffd700;
+    }
+
+    /* ===== Main Content ===== */
+    main {
+      margin-left: 250px;
+      padding: 40px;
+      flex: 1;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #2c3e50;
+      border-left: 5px solid #ffd700;
+      padding-left: 10px;
+    }
+
+    p {
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      background: linear-gradient(to right, #2c3e50, #34495e);
+      color: white;
+      padding: 60px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* ===== Skills Section ===== */
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    /* ===== Contact Form ===== */
+    form {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      max-width: 500px;
+    }
+
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    form button {
+      background: #2c3e50;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #ffd700;
+      color: #2c3e50;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <nav>
+    <h2>Mareeswaran</h2>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <h1>R. Mareeswaran</h1>
+      <p>Information Technology | Register No: 24BIT235</p>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I am <strong>R. Mareeswaran</strong>, an enthusiastic IT student with a passion for coding and creativity. Along with technical expertise, I enjoy <b>drawing portraits</b> and <b>singing</b>, which add an artistic side to my personality.</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <div class="skill-card">C Programming</div>
+        <div class="skill-card">C++ Programming</div>
+        <div class="skill-card">Python Programming</div>
+        <div class="skill-card">HTML & CSS</div>
+        <div class="skill-card">Drawing Portraits</div>
+        <div class="skill-card">Singing</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>✅ Built a responsive digital portfolio using <b>HTML, CSS, and JavaScript</b>.<br>
+         ✅ Designed creative layouts for better presentation.<br>
+         ✅ Demonstrated version control using GitHub.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p><b>Phone:</b> 6369887344</p>
+      <p><b>Email:</b> mari1462006@gmail.com</p>
+
+      <!-- Contact Form (replace action with Formspree link) -->
+      <form action="https://formspree.io/f/your-form-id" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 R. Mareeswaran | Digital Portfolio</p>
+    </footer>
+  </main>
+
+  <!-- JavaScript for smooth scroll -->
+  <script>
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+
